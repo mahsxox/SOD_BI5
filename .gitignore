@@ -2,6 +2,7 @@
 .env
 .venv/
 venv/
+sod_prijects/
 
 # Python и Jupyter
 __pycache__/
